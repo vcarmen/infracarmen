@@ -1,0 +1,9 @@
+# Copy this file to `terraform.tfvars`; keep these identity values equal to stage 1.
+project_name = "muyu-your-name"
+owner        = "your-name-or-github-handle"
+
+# A version tag makes every participant deploy the tested workshop image.
+image_uri = "ghcr.io/aws-user-group-la-paz/muyu-invoice-generator:v2026.07.02-r55.1"
+
+# Start with one task. Change this to 2 for the scaling exercise.
+desired_count = 1

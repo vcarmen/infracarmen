@@ -1,0 +1,4 @@
+# `mise install` gives maintainers the same tool versions used to test the workshop.
+[tools]
+terraform = "1.9.8"
+aws-cli = "2"

@@ -1,0 +1,3 @@
+# Copy this file to `terraform.tfvars`; use the same values as stages 1 and 2.
+project_name = "muyu-your-name"
+owner        = "your-name-or-github-handle"

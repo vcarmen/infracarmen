@@ -1,0 +1,17 @@
+# Terraform downloads providers into this working directory during `init`.
+.terraform/
+
+# State and saved plans describe deployed infrastructure and may contain secrets.
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Each participant creates local input values from the committed examples.
+terraform.tfvars
+
+# Terraform writes these files only after a crash or when using local overrides.
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json

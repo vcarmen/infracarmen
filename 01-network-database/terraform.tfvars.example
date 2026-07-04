@@ -1,0 +1,19 @@
+# Copy this file to `terraform.tfvars`; Terraform loads that filename automatically.
+# Use the same project_name and owner in all three stages.
+project_name = "muyu-your-name"
+owner        = "your-name-or-github-handle"
+
+# The /16 VPC contains the smaller /24 subnet ranges below.
+vpc_cidr     = "10.42.0.0/16"
+
+# Public subnets host the internet-facing ALB and the workshop ECS tasks.
+public_subnet_cidrs = [
+  "10.42.1.0/24",
+  "10.42.2.0/24",
+]
+
+# Database subnets have only local VPC routing and host the RDS subnet group.
+database_subnet_cidrs = [
+  "10.42.11.0/24",
+  "10.42.12.0/24",
+]
